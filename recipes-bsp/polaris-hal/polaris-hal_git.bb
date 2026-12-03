@@ -8,7 +8,7 @@ LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/MIT;md5=0835ade698e0bcf8506ecda2f7b4f302"
 
 SRC_URI = " \
-    git://github.com/soccentric-polaris/Polaris-HAL.git;protocol=https;branch=develop \
+    git://github.com/soccentric-polaris/Polaris-HAL.git;protocol=https;branch=master \
     file://security.md \
     file://fix-protos-cmakelists.patch \
 "
