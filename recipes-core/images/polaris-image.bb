@@ -41,7 +41,9 @@ IMAGE_INSTALL:append = " \
 "
 
 # Polaris stack
-IMAGE_INSTALL:append = " polaris-hal polaris-services"
+# Validation-only software; polaris-image-production sets this empty.
+POLARIS_VALIDATION_PACKAGES ?= "polaris-client"
+IMAGE_INSTALL:append = " polaris-hal ${POLARIS_VALIDATION_PACKAGES} polaris-services"
 
 # Target debugging and profiling
 IMAGE_FEATURES += "tools-debug"
