@@ -1,6 +1,6 @@
 SUMMARY = "Polaris OS production image"
 DESCRIPTION = "Polaris platform base with HAL, WebConfig and Instrumentation (where the board supports it). No validation client."
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 POLARIS_VALIDATION_PACKAGES = ""
 

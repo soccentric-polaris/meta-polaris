@@ -1,6 +1,6 @@
 SUMMARY = "Polaris OS image for medical deployments"
 DESCRIPTION = "Full-featured embedded Linux image (generic x86-64) with A/B OTA, gRPC, and hardware interface tools, tuned for the medical vertical."
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 require recipes-core/images/polaris-image.bb
 require recipes-core/images/polaris-image-common.inc

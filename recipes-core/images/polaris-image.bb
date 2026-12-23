@@ -2,7 +2,7 @@ SUMMARY = "Polaris OS — production image for Renesas RZ/G2L"
 DESCRIPTION = "Full image with A/B OTA, gRPC/Protobuf, Polaris-HAL, hardware \
 interface tooling, and connectivity."
 HOMEPAGE = "https://github.com/soccentric-polaris/Polaris-OS"
-LICENSE = "MIT"
+LICENSE = "AGPL-3.0-only"
 
 require recipes-extended/images/core-image-full-cmdline.bb
 IMAGE_FEATURES += "ssh-server-openssh"
