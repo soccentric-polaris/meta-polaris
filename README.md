@@ -1,18 +1,21 @@
 # meta-polaris
 
-Yocto layer for **Polaris** (Renesas RZ/G2L), part of the open-source Polaris platform from [SOCCENTRIC](https://soccentric.com).
+## Overview
 
-It is used by [Polaris-OS](https://github.com/soccentric-polaris/Polaris-OS), which holds the kas configuration that builds a full image.
+meta-polaris is the Yocto layer for Polaris on the Renesas RZ/G2L. It carries image, kernel, U-Boot, SWUpdate and application recipes.
 
-## Contributing
+## How it fits
 
-Open pull requests against `develop`. See the [contributing guide](https://github.com/soccentric-polaris/.github/blob/main/CONTRIBUTING.md).
+![How meta-polaris fits in](docs/diagrams/system.drawio.svg)
+
+Polaris-OS includes this layer through its kas configuration. Its recipes fetch and build Polaris-Client, Polaris-HAL and Polaris-Configuration.
+
+## Getting started
+
+See [Getting started](docs/getting-started.md).
+
+More detail: [docs/overview.md](docs/overview.md).
 
 ## License
 
-Dual licensed.
-
-- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
-- **Production license:** for products that keep their source closed, contact info@soccentric.com.
-
-Third-party code in this repository keeps its own license.
+Dual licensed: AGPL-3.0-only (see [LICENSE](LICENSE)), or a production license for closed-source products (contact info@soccentric.com). Third-party code keeps its own license.
